@@ -21,7 +21,7 @@ func main() {
 
 	// apiKey := os.Getenv("OPENROUTER_API_KEY")
 	// baseUrl := os.Getenv("OPENROUTER_BASE_URL")
-	# Use local LM for test
+	// Use local LM for test
 	apiKey := "EMPTY"
 	baseUrl := "http://100.80.20.2:4001/v1"
 	if baseUrl == "" {
